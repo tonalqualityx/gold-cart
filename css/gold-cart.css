@@ -1,0 +1,159 @@
+/* Gold Cart Main Styles */
+.indgc-status-indicator {
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  background: #fff;
+  border: 2px solid #e0e0e0;
+}
+.indgc-status-indicator.indgc-status-premium {
+  border-color: #d4af37;
+  background: linear-gradient(135deg, #fffbf0 0%, #fff8e5 100%);
+}
+.indgc-status-indicator.indgc-status-standard {
+  border-color: #ccc;
+}
+
+.indgc-status-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.indgc-status-icon {
+  font-size: 32px;
+  margin-right: 12px;
+  line-height: 1;
+}
+.indgc-status-premium .indgc-status-icon {
+  color: #d4af37;
+}
+.indgc-status-standard .indgc-status-icon {
+  color: #999;
+}
+
+.indgc-status-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+.indgc-status-premium .indgc-status-title {
+  color: #d4af37;
+}
+
+.indgc-status-message {
+  margin-bottom: 15px;
+}
+.indgc-status-message p {
+  margin: 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+.indgc-status-action {
+  margin-top: 15px;
+}
+.indgc-status-action .button {
+  background: #d4af37;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 4px;
+  display: inline-block;
+  transition: background 0.3s;
+}
+.indgc-status-action .button:hover {
+  background: #b8941f;
+}
+
+.indgc-premium-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  background: #d4af37;
+  color: #333;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.indgc-premium-notice {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 40px;
+  text-align: center;
+  background: #fff;
+  border: 2px solid #d4af37;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.indgc-premium-notice h1 {
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+.indgc-premium-notice p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 30px;
+}
+.indgc-premium-notice .button {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #d4af37;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+.indgc-premium-notice .button:hover {
+  background: #b8941f;
+}
+
+.indgc-status-notice.woocommerce-message {
+  border-left-color: #d4af37;
+}
+.indgc-status-notice.woocommerce-message:before {
+  color: #d4af37;
+}
+
+.wp-admin .column-gold_cart {
+  width: 80px;
+  text-align: center;
+}
+.wp-admin .card.indgc-danger {
+  border-color: #dc3232;
+}
+.wp-admin .card.indgc-danger h2 {
+  color: #dc3232;
+}
+.wp-admin .indgc-char-counter {
+  font-size: 12px;
+  color: #666;
+  margin-top: 5px;
+}
+
+#billing_phone:invalid {
+  border-color: #dc3232;
+}
+#billing_phone:valid {
+  border-color: #46b450;
+}
+
+@keyframes goldShine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+.indgc-status-premium .indgc-status-icon {
+  animation: goldShine 3s linear infinite;
+  background: linear-gradient(90deg, #d4af37 0%, #f4e4c1 50%, #d4af37 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

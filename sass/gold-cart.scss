@@ -1,0 +1,209 @@
+// Gold Cart Main Styles
+
+// Variables
+$gold-color: #d4af37;
+$gold-light: #f4e4c1;
+$gold-dark: #b8941f;
+$gray-light: #f0f0f0;
+$gray-medium: #666;
+$gray-dark: #333;
+
+// Status Indicator
+.indgc-status-indicator {
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    background: #fff;
+    border: 2px solid #e0e0e0;
+    
+    &.indgc-status-premium {
+        border-color: $gold-color;
+        background: linear-gradient(135deg, #fffbf0 0%, #fff8e5 100%);
+    }
+    
+    &.indgc-status-standard {
+        border-color: #ccc;
+    }
+}
+
+.indgc-status-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.indgc-status-icon {
+    font-size: 32px;
+    margin-right: 12px;
+    line-height: 1;
+    
+    .indgc-status-premium & {
+        color: $gold-color;
+    }
+    
+    .indgc-status-standard & {
+        color: #999;
+    }
+}
+
+.indgc-status-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    
+    .indgc-status-premium & {
+        color: $gold-color;
+    }
+}
+
+.indgc-status-message {
+    margin-bottom: 15px;
+    
+    p {
+        margin: 0;
+        color: #555;
+        line-height: 1.6;
+    }
+}
+
+.indgc-status-action {
+    margin-top: 15px;
+    
+    .button {
+        background: $gold-color;
+        color: #fff;
+        border: none;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 4px;
+        display: inline-block;
+        transition: background 0.3s;
+        
+        &:hover {
+            background: $gold-dark;
+        }
+    }
+}
+
+// Premium Badge
+.indgc-premium-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    background: $gold-color;
+    color: $gray-dark;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+// Premium Notice
+.indgc-premium-notice {
+    max-width: 600px;
+    margin: 100px auto;
+    padding: 40px;
+    text-align: center;
+    background: #fff;
+    border: 2px solid $gold-color;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    
+    h1 {
+        color: $gold-color;
+        margin-bottom: 20px;
+    }
+    
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: $gray-dark;
+        margin-bottom: 30px;
+    }
+    
+    .button {
+        display: inline-block;
+        padding: 12px 30px;
+        background: $gold-color;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 4px;
+        transition: background 0.3s;
+        
+        &:hover {
+            background: $gold-dark;
+        }
+    }
+}
+
+// Status Change Notice
+.indgc-status-notice {
+    &.woocommerce-message {
+        border-left-color: $gold-color;
+        
+        &:before {
+            color: $gold-color;
+        }
+    }
+}
+
+// Admin Styles
+.wp-admin {
+    // Products List Column
+    .column-gold_cart {
+        width: 80px;
+        text-align: center;
+    }
+    
+    // Admin Card
+    .card {
+        &.indgc-danger {
+            border-color: #dc3232;
+            
+            h2 {
+                color: #dc3232;
+            }
+        }
+    }
+    
+    // Character Counter
+    .indgc-char-counter {
+        font-size: 12px;
+        color: $gray-medium;
+        margin-top: 5px;
+    }
+}
+
+// Phone Field
+#billing_phone {
+    &:invalid {
+        border-color: #dc3232;
+    }
+    
+    &:valid {
+        border-color: #46b450;
+    }
+}
+
+// Animations
+@keyframes goldShine {
+    0% {
+        background-position: -200% center;
+    }
+    100% {
+        background-position: 200% center;
+    }
+}
+
+.indgc-status-premium .indgc-status-icon {
+    animation: goldShine 3s linear infinite;
+    background: linear-gradient(
+        90deg,
+        $gold-color 0%,
+        $gold-light 50%,
+        $gold-color 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
